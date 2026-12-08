@@ -24,8 +24,7 @@ const defaultGift: GiftData = {
   birthdayImage: "/images/birthday-aya.png",          // صورة الهدية النهائية
   accentColor: "#38bdf8",                             // اللون الأزرق الفاتح المتوافق مع التصميم الجديد
   musicUrl: "",                                       // رابط الموسيقى هنا
-  message: `Happy Birthday, My Hamoudi ♡
-
+  message: `
 Birthday Message ♡
 
 كل سنة وانت طيب وبخير يا حبيبي 🥹♥️

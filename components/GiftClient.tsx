@@ -459,10 +459,10 @@ export default function GiftClient({ data }: Props) {
               />
             </div>
 
-            <h2 className="letter-title" style={{ marginTop: '0', color: '#f472b6' }}>To my favorite person,</h2>
+            <h2 className="letter-title" style={{ marginTop: '0', color: '#f472b6' }}>my favorite person,</h2>
 
             <div className="letter-scroll-area">
-              <div className="letter-body" style={{ color: '#f472b6' }}>{data.message}</div>
+              <div className="letter-body" dir="auto" style={{ color: '#f472b6' }}>{data.message}</div>
               <div className="letter-divider"><span>✦</span></div>
               <div className="signature" style={{ color: '#f472b6' }}>
                 <p>With all my love,</p>
@@ -541,7 +541,7 @@ export default function GiftClient({ data }: Props) {
                 </div>
                 {currentPhotoIndex === 1 && (
                   <p dir="rtl" style={{ color: '#fbcfe8', marginTop: '12px', fontWeight: 'bold' }}>
-                    هفضل استحملك لغايه ما اجيب منك نسخه مصغره 😂♥️
+                    بحبك وهفضل استحملك لغايه ما اجيب منك نسخه مصغره زي دي 😂♥️
                   </p>
                 )}
               </div>

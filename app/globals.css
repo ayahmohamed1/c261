@@ -254,8 +254,8 @@ html, body {
 }
 .top-accent-sq { width: 14px; height: 14px; background: #fbcfe8; margin: 0 auto 1.5rem; border-radius: 2px; }
 .letter-title { color: #f472b6; font-family: 'Georgia', serif; font-style: italic; font-size: 2rem; margin-bottom: 1.2rem; text-align: center; }
-.letter-body { color: #f4f4f5; line-height: 1.9; font-size: 1.05rem; white-space: pre-wrap; text-align: left; margin-bottom: 1.5rem; }
-.arabic-letter-body { direction: rtl; text-align: right; line-height: 2; }
+.letter-body { color: #f4f4f5; line-height: 1.9; font-size: 1.05rem; white-space: pre-wrap; text-align: start; unicode-bidi: plaintext; margin-bottom: 1.5rem; }
+.arabic-letter-body { direction: rtl; text-align: start; line-height: 2; }
 .extra-page-signature { color: #f472b6; text-align: center; font-family: Georgia, serif; font-size: 1.2rem; }
 .letter-divider { border-top: 1px solid #451325; margin: 1.5rem 0; position: relative; display: flex; justify-content: center; }
 .letter-divider span { background: #0d0407; color: #f472b6; position: absolute; top: -10px; padding: 0 10px; font-size: 0.9rem; }
